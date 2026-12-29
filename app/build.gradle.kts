@@ -74,12 +74,8 @@ android {
     }
 }
 
-configurations.configureEach {
-    exclude(group = "com.google.guava", module = "listenablefuture")
-}
-
 dependencies {
-    implementation("com.cefrium:cefrium-sdk:0.9.4")
+    implementation("com.cefrium:cefrium-sdk:0.24.1")
     implementation("info.guardianproject:tor-android:0.4.9.12")
     implementation("info.guardianproject:jtorctl:0.4.5.7")
     implementation("com.wireguard.android:tunnel:1.0.20260102")

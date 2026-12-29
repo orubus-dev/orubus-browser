@@ -6,7 +6,7 @@ Status: selected for integration validation, not yet approved for stable distrib
 
 Use the prebuilt Cefrium SDK, which embeds Chromium through the Chromium Embedded Framework (CEF), rather than build Chromium from source or use Android System WebView. Pin the SDK version in Gradle and distribute the engine inside the Orubus app.
 
-Pinned candidate: Cefrium SDK 0.9.4.
+Pinned candidate: Cefrium SDK 0.24.1.
 
 ## Why this direction
 
