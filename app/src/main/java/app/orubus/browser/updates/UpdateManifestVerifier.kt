@@ -105,7 +105,7 @@ object UpdateManifestVerifier {
                 minAppVersionCode, maxAppVersionCode, mediaType)
         }
         require(packs.map { it.id }.distinct().size == packs.size) { "Duplicate pack identifiers." }
-        VerifiedUpdateManifest(channel, generatedAt, packs)
+        return VerifiedUpdateManifest(channel, generatedAt, packs)
     }
 
     fun sha256Hex(bytes: ByteArray): String =
